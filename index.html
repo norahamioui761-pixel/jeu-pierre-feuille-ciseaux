@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pierre - Feuille - Ciseaux</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="game">
+    <h1>Pierre – Feuille – Ciseaux</h1>
+
+    <section class="scores">
+      <div class="score-box">
+        <h2>Joueur</h2>
+        <p id="playerScore" class="score">0</p>
+      </div>
+      <div class="score-box">
+        <h2>Ordinateur</h2>
+        <p id="computerScore" class="score">0</p>
+      </div>
+    </section>
+
+    <h3>Faites votre choix :</h3>
+    <section class="choices">
+      <button class="choice" data-choice="pierre">
+        <span class="emoji">✊</span>
+        <span>Pierre</span>
+      </button>
+      <button class="choice" data-choice="feuille">
+        <span class="emoji">✋</span>
+        <span>Feuille</span>
+      </button>
+      <button class="choice" data-choice="ciseaux">
+        <span class="emoji">✌️</span>
+        <span>Ciseaux</span>
+      </button>
+    </section>
+
+    <section class="result-box">
+      <h3>Résultat de la partie</h3>
+      <p>Votre choix : <strong id="playerChoice">-</strong></p>
+      <p>Choix de l'ordinateur : <strong id="computerChoice">-</strong></p>
+      <p id="result" class="result">En attente de votre choix...</p>
+      <p class="rounds">Parties jouées : <span id="rounds">0</span></p>
+      <button id="resetBtn" class="reset">Réinitialiser</button>
+    </section>
+  </main>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
